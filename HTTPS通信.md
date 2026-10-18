@@ -49,8 +49,8 @@
        participant C as クライアント
        participant S as サーバ
 
-           C->>S:ClientHello（暗号方式(共通鍵暗号方式)・鍵共有情報）
-           S-->>C:ServerHello（暗号方式(共通鍵暗号方式)・鍵共有情報）
+           C->>S:ClientHello
+           S-->>C:ServerHello
 
            S->>S: 共通鍵を導出
            C->>C: 共通鍵を導出
