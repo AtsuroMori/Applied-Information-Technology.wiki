@@ -17,9 +17,9 @@
        participant B as クライアント
        participant S as サーバ（TCP 443番）
    
-       B->>S: ① SYN
-       S-->>B: ② SYN + ACK
-       B->>S: ③ ACK
+       B->>S: SYN
+       S-->>B: SYN + ACK
+       B->>S: ACK
    
    ```
 
@@ -49,23 +49,23 @@
        participant C as クライアント
        participant S as サーバ
 
-           C->>S:①ClientHello（暗号方式(共通鍵暗号方式)・鍵共有情報）
-           S-->>C:②ServerHello（暗号方式(共通鍵暗号方式)・鍵共有情報）
+           C->>S:ClientHello（暗号方式(共通鍵暗号方式)・鍵共有情報）
+           S-->>C:ServerHello（暗号方式(共通鍵暗号方式)・鍵共有情報）
 
-           S->>S: ③共通鍵を導出
-           C->>C: ④共通鍵を導出
+           S->>S: 共通鍵を導出
+           C->>C: 共通鍵を導出
 
        rect rgb(235,250,240)
            Note over C,S: ここから暗号化して送受信
-           S-->>C: ⑤Certificate（サーバ証明書）
-           S-->>C: ⑥CertificateVerify（サーバの署名）
-           C->>C: ⑦サーバ証明書と署名を検証
+           S-->>C: Certificate（サーバ証明書）
+           S-->>C: CertificateVerify（サーバの署名）
+           C->>C: サーバ証明書と署名を検証
 
-           S-->>C: ⑧Finished
-           C->>C: ⑨サーバ側のハンドシェイクを検証
+           S-->>C: Finished
+           C->>C: サーバ側のハンドシェイクを検証
 
-           C->>S: ⑩Finished
-           S->>S: ⑪クライアント側のハンドシェイクを検証
+           C->>S: Finished
+           S->>S: クライアント側のハンドシェイクを検証
        end	
 
    ```
