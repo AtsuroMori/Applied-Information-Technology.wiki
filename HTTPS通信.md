@@ -27,7 +27,7 @@
 ## 2. 認証・鍵共有
 - TLSハンドシェイク
 
-   ※TLS(Transport Layer Security)はSSL(Secure Sockets Layer)の後継（改良版）
+   ※TLS(`Transport Layer Security`)はSSL(`Secure Sockets Layer`)の後継（改良版）
 
    | 処理 | 目的 | 送信情報 |
    |---|---|---|
