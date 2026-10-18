@@ -67,5 +67,30 @@
        end	
 
    ```
+## 3. リクエスト
+```mermaid
+sequenceDiagram
+    autonumber
+    participant C as クライアント
+    participant S as サーバ
+
+    C->>C: HTTPリクエストを共通鍵で暗号化
+    C->>S: 暗号化したHTTPリクエストを送信
+    S->>S: HTTPリクエストを共通鍵で復号
+    S->>S: HTTPリクエストを処理
+```
+## 4.レスポンス
+```mermaid
+sequenceDiagram
+    autonumber
+    participant C as クライアント
+    participant S as サーバ
+
+    S->>S: HTTPレスポンスを生成
+    S->>S: HTTPレスポンスを共通鍵で暗号化
+    S-->>C: 暗号化したHTTPレスポンスを送信
+    C->>C: HTTPレスポンスを共通鍵で復号
+    C->>C: HTTPレスポンスを処理
+```
 
 
