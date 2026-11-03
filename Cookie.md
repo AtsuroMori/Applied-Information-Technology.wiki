@@ -29,7 +29,7 @@ sequenceDiagram
 
 3. Cookieのセキュリティ対策
 
-属性 | 目的 | 防ぎたいリスク
+   属性 | 目的 | 防ぎたいリスク
    -- | -- | --
    Secure | CookieをHTTPS通信でのみ送信する | HTTP通信によるCookieの盗聴
    HttpOnly | JavaScriptからCookieを読み取れないようにする | XSSによるCookieの窃取
