@@ -1,9 +1,9 @@
 # 1周目
-<img width="117" height="84" alt="image" src="https://github.com/user-attachments/assets/4dbfa5ce-9206-48e5-9801-869e53df2de6" />
+
 
 | 設問 | あなた | 模範解答 | 判定 |
 |---|---|---|---|
-| 1 a | 図で解答 | **自己参照の矢印（1対多）** | 〇 |
+| 1 a | <img width="117" height="84" alt="image" src="https://github.com/user-attachments/assets/17f5f015-5741-44a4-bacd-8617d717ff54" /> | **自己参照の矢印（1対多）** | 〇 |
 | 1 b | → | **―（1対1）** | ✕ |
 | 1 c | 追跡番号 | 追跡番号 | ◯ |
 | 1 d | → | → | ◯ |
