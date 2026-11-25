@@ -12,3 +12,19 @@
 | 3 k | 空欄 | **CHAR(4) DEFAULT '1234' NOT NULL** | ✕ |
 | 3 l | PRIMARY KEY | PRIMARY KEY | ◯ |
 | 3 m | 空欄 | **FOREIGN KEY** | ✕ |
+
+# 2周目
+
+| 設問 | あなた | 模範解答 | 1周目 | 2周目 |
+|---|---|---|---|---|
+| 1 a | 年月 | 年月 | ◯ | ◯ |
+| 1 b | ↑ | ↑ | ◯ | ◯ |
+| 1 c・d（順不同） | 情報端末ID（破線） | 情報端末ID（破線） | ◯ | ◯ |
+|  | 従業員ID（破線） | 従業員ID（破線） | ◯ | ◯ |
+| 1 e | ↓ | ↓ | ◯ | ◯ |
+| 1 f | 自己参照の矢印 | 自己参照の矢印 | ✕（空欄） | ◯ |
+| 2 | オ | オ | ◯ | ◯ |
+| 3 j | SELECT(契約ID,暗証番号) | SELECT (契約ID, 暗証番号) | ✕（SELECT） | ◯ |
+| 3 k | CHAR(4) 1234 NOT NULL | CHAR(4) DEFAULT '1234' NOT NULL | ✕（空欄） | ✕（2回連続） |
+| 3 l | PRIMARY KEY | PRIMARY KEY | ◯ | ◯ |
+| 3 m | FOREIGN KEY | FOREIGN KEY | ✕（空欄） | ◯ |
